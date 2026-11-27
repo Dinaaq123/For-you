@@ -1,0 +1,1015 @@
+
+/* =====================================
+   BAGIAN 1. WARNA DAN PENGATURAN DASAR
+===================================== */
+
+:root {
+    --pink: #ffd6e8;
+    --pink-dark: #ed9fc9;
+    --lavender: #dccbff;
+    --purple: #8055a5;
+    --purple-dark: #57346f;
+    --white: #fff9fd;
+    --text: #704b83;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Nunito', sans-serif;
+
+    background: linear-gradient(
+        135deg,
+        #ffe4f1,
+        #e9ddff,
+        #fce8f5
+    );
+
+    color: var(--text);
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+button {
+    font-family: inherit;
+    border: none;
+    cursor: pointer;
+}
+
+
+/* =====================================
+   BAGIAN 2. HUJAN HATI DAN BINTANG
+===================================== */
+
+#particle-container {
+    position: fixed;
+    inset: 0;
+    overflow: hidden;
+    pointer-events: none;
+    z-index: 50;
+}
+
+.particle {
+    position: absolute;
+    top: -40px;
+    animation: falling linear forwards;
+}
+
+@keyframes falling {
+
+    to {
+        transform: translateY(110vh) rotate(360deg);
+        opacity: 0;
+    }
+
+}
+
+
+/* =====================================
+   BAGIAN 3. PENGATURAN HALAMAN
+===================================== */
+
+.screen {
+    display: none;
+
+    min-height: 100vh;
+
+    padding: 60px 20px 40px;
+
+    justify-content: center;
+    align-items: center;
+
+    flex-direction: column;
+}
+
+.screen.active {
+    display: flex;
+    animation: fadeIn 0.7s ease;
+}
+
+.hidden {
+    display: none !important;
+}
+
+@keyframes fadeIn {
+
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+}
+
+
+/* =====================================
+   BAGIAN 4. HALAMAN PEMBUKA
+===================================== */
+
+.opening-card {
+
+    max-width: 460px;
+    width: 100%;
+
+    background: var(--white);
+
+    border: 5px solid white;
+    outline: 3px solid #efb3d7;
+
+    border-radius: 35px;
+
+    padding: 35px 25px;
+
+    text-align: center;
+
+    box-shadow:
+        0 15px 35px #9d68b933;
+
+    position: relative;
+    overflow: hidden;
+
+}
+
+.decoration {
+    font-size: 28px;
+    margin: 15px 0;
+}
+
+.cat {
+    font-size: 85px;
+    animation: float 3s infinite ease-in-out;
+}
+
+.subtitle {
+    font-size: 11px;
+    letter-spacing: 3px;
+    font-weight: 900;
+    color: #c47bb4;
+    margin: 15px 0;
+}
+
+.opening-card h1 {
+
+    font-family: 'Pacifico', cursive;
+
+    font-size: clamp(30px, 7vw, 42px);
+
+    color: #a958a4;
+
+    margin: 10px 0;
+
+}
+
+.doyi-name {
+    font-size: 30px;
+    color: var(--purple);
+}
+
+.age-circle {
+
+    background: linear-gradient(
+        135deg,
+        #efb1d5,
+        #c5a4ed
+    );
+
+    width: 125px;
+    height: 125px;
+
+    border-radius: 50%;
+
+    margin: 22px auto;
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    flex-direction: column;
+
+    color: white;
+
+    border: 5px solid white;
+
+    outline: 3px dashed #dba6d4;
+
+    box-shadow: 0 8px 20px #a879b744;
+
+}
+
+.age-circle span {
+    font-size: 45px;
+    font-weight: 900;
+    line-height: 1;
+}
+
+.age-circle small {
+    font-size: 10px;
+    font-weight: 900;
+    letter-spacing: 2px;
+}
+
+.opening-message {
+    font-size: 14px;
+    line-height: 1.8;
+    margin: 8px auto;
+    max-width: 320px;
+}
+
+
+/* =====================================
+   BAGIAN 5. TOMBOL
+===================================== */
+
+.main-button {
+
+    background: linear-gradient(
+        135deg,
+        #e987bf,
+        #a77bcd
+    );
+
+    color: white;
+
+    padding: 13px 25px;
+
+    border-radius: 30px;
+
+    font-size: 14px;
+    font-weight: 900;
+
+    margin: 12px 5px;
+
+    box-shadow: 0 6px 15px #b77bb755;
+
+    transition: 0.3s;
+
+}
+
+.main-button:hover {
+    transform: translateY(-4px) scale(1.04);
+}
+
+.main-button:disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+    transform: none;
+}
+
+.secondary-button {
+
+    background: white;
+
+    color: var(--purple);
+
+    padding: 13px 22px;
+
+    border-radius: 30px;
+
+    border: 2px solid #d9b5e9;
+
+    font-size: 14px;
+    font-weight: 900;
+
+    margin: 12px 5px;
+
+}
+
+
+/* =====================================
+   BAGIAN 6. JUDUL BAGIAN
+===================================== */
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.section-heading h1 {
+
+    font-family: 'Pacifico', cursive;
+
+    font-size: clamp(27px, 6vw, 40px);
+
+    color: #a65a9f;
+
+    margin-bottom: 10px;
+
+}
+
+.section-heading p {
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+
+/* =====================================
+   BAGIAN 7. AMPLOP SURAT
+===================================== */
+
+.envelope-area {
+
+    display: flex;
+
+    align-items: center;
+
+    flex-direction: column;
+
+    text-align: center;
+
+    width: 100%;
+
+}
+
+.envelope {
+
+    width: 290px;
+    height: 190px;
+
+    position: relative;
+
+    cursor: pointer;
+
+    margin: 50px auto 25px;
+
+    filter: drop-shadow(
+        0 12px 12px #8055a533
+    );
+
+}
+
+.envelope-back {
+
+    position: absolute;
+
+    inset: 0;
+
+    background: #e99fc9;
+
+    border-radius: 8px;
+
+}
+
+.letter-paper {
+
+    position: absolute;
+
+    left: 10%;
+    top: 8%;
+
+    width: 80%;
+    height: 85%;
+
+    background: #fff9fd;
+
+    border-radius: 8px;
+
+    padding: 15px;
+
+    z-index: 2;
+
+    transition: transform 1s ease;
+
+    overflow: hidden;
+
+    font-size: 12px;
+    line-height: 1.6;
+
+}
+
+.letter-paper h2 {
+
+    font-family: 'Pacifico', cursive;
+
+    color: #ad5eaa;
+
+    margin-bottom: 8px;
+
+}
+
+.letter-paper p {
+    margin-bottom: 8px;
+}
+
+.signature {
+
+    margin-top: 10px;
+
+    color: #c06caa;
+
+    font-weight: 900;
+
+}
+
+.envelope-front {
+
+    position: absolute;
+
+    inset: 0;
+
+    background: #f5c2dc;
+
+    clip-path: polygon(
+        0 0,
+        50% 58%,
+        100% 0,
+        100% 100%,
+        0 100%
+    );
+
+    border-radius: 8px;
+
+    z-index: 4;
+
+}
+
+.envelope-flap {
+
+    position: absolute;
+
+    inset: 0;
+
+    background: #e8a4cc;
+
+    clip-path: polygon(
+        0 0,
+        100% 0,
+        50% 65%
+    );
+
+    transform-origin: top center;
+
+    transition: transform 0.8s ease;
+
+    z-index: 5;
+
+}
+
+.envelope-heart {
+
+    position: absolute;
+
+    z-index: 6;
+
+    left: 50%;
+    top: 65%;
+
+    transform: translate(-50%, -50%);
+
+    color: #d35e9e;
+
+    font-size: 35px;
+
+    transition: 0.5s;
+
+}
+
+.envelope.open .envelope-flap {
+
+    transform: rotateX(180deg);
+
+    z-index: 1;
+
+}
+
+.envelope.open .letter-paper {
+
+    transform: translateY(-125px);
+
+    z-index: 3;
+
+}
+
+.envelope.open .envelope-heart {
+    opacity: 0;
+}
+
+#envelopeHint {
+    font-size: 13px;
+    margin-bottom: 12px;
+}
+
+
+/* =====================================
+   BAGIAN 8. KARTU ULANG TAHUN
+===================================== */
+
+.birthday-card {
+
+    max-width: 500px;
+
+    width: 100%;
+
+    background: #fff9fd;
+
+    border: 5px solid white;
+
+    outline: 3px solid #eab0d8;
+
+    border-radius: 35px;
+
+    padding: 30px 25px;
+
+    text-align: center;
+
+    box-shadow: 0 15px 35px #8d61ac33;
+
+}
+
+.birthday-card h1 {
+
+    font-family: 'Pacifico', cursive;
+
+    font-size: 36px;
+
+    color: #a958a4;
+
+}
+
+.birthday-card > h2 {
+
+    font-size: 25px;
+
+    color: #9561ba;
+
+}
+
+.birthday-cake {
+
+    font-size: 85px;
+
+    margin: 15px;
+
+    animation: float 3s infinite ease-in-out;
+
+}
+
+.age-box {
+
+    background: #f8e3f2;
+
+    border-radius: 20px;
+
+    padding: 15px;
+
+    margin: 15px 0;
+
+}
+
+.age-box span {
+
+    font-size: 65px;
+
+    font-weight: 900;
+
+    color: #a879ca;
+
+    text-shadow: 3px 3px white;
+
+}
+
+.age-box p {
+
+    font-size: 12px;
+
+    font-weight: 800;
+
+}
+
+.birthday-message {
+
+    background: #fcecf7;
+
+    border-radius: 20px;
+
+    padding: 22px;
+
+    line-height: 1.9;
+
+    font-size: 13px;
+
+}
+
+.birthday-message h3 {
+
+    color: #a04e9a;
+
+    margin-bottom: 12px;
+
+}
+
+.birthday-message p {
+    margin-bottom: 13px;
+}
+
+.love-text {
+
+    font-family: 'Pacifico', cursive;
+
+    font-size: 20px;
+
+    margin-top: 15px;
+
+}
+
+.footer-text {
+
+    margin-top: 22px;
+
+    font-size: 12px;
+
+    font-weight: 800;
+
+    color: #b26ba7;
+
+}
+
+
+/* =====================================
+   BAGIAN 9. TOMBOL NAVIGASI
+===================================== */
+
+.navigation {
+    text-align: center;
+    margin-top: 15px;
+}
+
+
+/* =====================================
+   BAGIAN 10. GALERI FOTO
+===================================== */
+
+.gallery {
+
+    display: grid;
+
+    grid-template-columns: repeat(
+        2,
+        minmax(0, 1fr)
+    );
+
+    gap: 18px;
+
+    max-width: 650px;
+
+    width: 100%;
+
+}
+
+.photo-card {
+
+    background: white;
+
+    padding: 10px 10px 15px;
+
+    border-radius: 15px;
+
+    box-shadow: 0 7px 18px #8055a522;
+
+    transform: rotate(-2deg);
+
+    transition: 0.3s;
+
+}
+
+.photo-card:nth-child(even) {
+    transform: rotate(2deg);
+}
+
+.photo-card:hover {
+    transform: rotate(0deg) scale(1.04);
+}
+
+.photo-card img {
+
+    display: block;
+
+    width: 100%;
+
+    height: 190px;
+
+    object-fit: cover;
+
+    border-radius: 10px;
+
+    background: #f4d8ed;
+
+    cursor: pointer;
+
+}
+
+.photo-card p {
+
+    text-align: center;
+
+    font-size: 12px;
+
+    font-weight: 900;
+
+    margin-top: 12px;
+
+}
+
+.gallery-note {
+
+    text-align: center;
+
+    font-family: 'Pacifico', cursive;
+
+    color: #a35b9d;
+
+    margin: 25px 0 10px;
+
+    font-size: 15px;
+
+}
+
+
+/* =====================================
+   BAGIAN 11. FOTO DIPERBESAR
+===================================== */
+
+.photo-viewer {
+
+    display: none;
+
+    position: fixed;
+
+    inset: 0;
+
+    z-index: 200;
+
+    background: #392246ed;
+
+    justify-content: center;
+
+    align-items: center;
+
+    padding: 25px;
+
+}
+
+.photo-viewer.show {
+    display: flex;
+}
+
+.photo-viewer img {
+
+    max-width: 90%;
+
+    max-height: 80vh;
+
+    border: 8px solid white;
+
+    border-radius: 15px;
+
+}
+
+.close-photo {
+
+    position: absolute;
+
+    top: 20px;
+
+    right: 25px;
+
+    font-size: 35px;
+
+    background: transparent;
+
+    color: white;
+
+}
+
+
+/* =====================================
+   BAGIAN 12. PESAN RAHASIA
+===================================== */
+
+.secret-card {
+
+    background: #fff9fd;
+
+    border: 5px solid white;
+
+    outline: 3px solid #e6b2d9;
+
+    border-radius: 30px;
+
+    max-width: 480px;
+
+    width: 100%;
+
+    padding: 30px 25px;
+
+    text-align: center;
+
+    box-shadow: 0 15px 35px #8055a533;
+
+}
+
+.lock-icon {
+
+    font-size: 65px;
+
+    margin-bottom: 10px;
+
+}
+
+.secret-card h1 {
+
+    font-family: 'Pacifico', cursive;
+
+    color: #a958a4;
+
+    font-size: 32px;
+
+    margin-bottom: 15px;
+
+}
+
+.secret-description {
+
+    font-size: 13px;
+
+    line-height: 1.8;
+
+    margin-bottom: 20px;
+
+}
+
+.password-area input {
+
+    width: 100%;
+
+    padding: 14px;
+
+    border-radius: 15px;
+
+    border: 2px solid #e5b8de;
+
+    background: #fff4fb;
+
+    outline: none;
+
+    color: var(--purple);
+
+    font-size: 14px;
+
+    text-align: center;
+
+}
+
+.password-area input:focus {
+
+    border-color: #a77bcd;
+
+    box-shadow: 0 0 0 3px #e8d8f8;
+
+}
+
+.error-message {
+
+    font-size: 12px;
+
+    color: #d84c8b;
+
+    margin-top: 10px;
+
+}
+
+.secret-message {
+
+    background: #fce8f6;
+
+    padding: 22px;
+
+    border-radius: 20px;
+
+    margin-top: 22px;
+
+    line-height: 1.9;
+
+    font-size: 13px;
+
+    animation: fadeIn 0.7s ease;
+
+}
+
+.secret-message h2 {
+
+    font-family: 'Pacifico', cursive;
+
+    color: #a04e9a;
+
+    font-size: 20px;
+
+    margin: 12px 0;
+
+}
+
+.secret-message p {
+    margin: 12px 0;
+}
+
+.secret-hearts {
+    font-size: 25px;
+}
+
+.secret-message .signature {
+
+    font-weight: 900;
+
+    color: #b45a9c;
+
+}
+
+
+/* =====================================
+   BAGIAN 13. FOOTER
+===================================== */
+
+footer {
+
+    text-align: center;
+
+    font-size: 11px;
+
+    padding: 25px 10px;
+
+    color: #9867a9;
+
+    font-weight: 800;
+
+}
+
+
+/* =====================================
+   BAGIAN 14. ANIMASI MELAYANG
+===================================== */
+
+@keyframes float {
+
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-12px);
+    }
+
+}
+
+
+/* =====================================
+   BAGIAN 15. TAMPILAN HP
+===================================== */
+
+@media (max-width: 500px) {
+
+    .screen {
+        padding: 35px 15px;
+    }
+
+    .opening-card {
+        padding: 30px 18px;
+    }
+
+    .birthday-card {
+        padding: 25px 17px;
+    }
+
+    .birthday-card h1 {
+        font-size: 29px;
+    }
+
+    .gallery {
+        gap: 12px;
+    }
+
+    .photo-card img {
+        height: 140px;
+    }
+
+    .photo-card {
+        padding: 7px 7px 12px;
+    }
+
+    .photo-card p {
+        font-size: 10px;
+    }
+
+    .envelope {
+        transform: scale(0.9);
+        margin: 30px auto 15px;
+    }
+
+}

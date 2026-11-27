@@ -1,0 +1,531 @@
+
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Happy 20th Birthday Doyi 💗</title>
+
+    <!-- Menghubungkan file CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Menggunakan Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Pacifico&display=swap"
+          rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- TEMPAT HUJAN HATI DAN BINTANG -->
+    <div id="particle-container"></div>
+
+
+    <!-- ==========================
+         HALAMAN 1: PEMBUKA
+    =========================== -->
+
+    <section id="opening" class="screen active">
+
+        <div class="opening-card">
+
+
+            <p class="subtitle">
+                A LITTLE SURPRISE FOR YOU
+            </p>
+
+            <h1>Happy Birthday!</h1>
+
+            <h2 class="doyi-name">
+                Doyi
+            </h2>
+
+          
+            <div class="cat">
+                🐱
+            </div>
+
+            <p class="opening-message">
+                Hari ini adalah hari spesialmu 
+            </p>
+
+            <p class="opening-message">
+                Jadi aku punya hadiah kecil untukmu...
+            </p>
+
+            <button class="main-button"
+                    onclick="startJourney()">
+
+                Buka Hadiahmu 💌
+
+            </button>
+
+
+        </div>
+
+    </section>
+
+
+    <!-- ==========================
+         HALAMAN 2: AMPLOP SURAT
+    =========================== -->
+
+    <section id="letterPage" class="screen">
+
+        <div class="section-heading">
+
+            <p class="subtitle">
+                A LETTER JUST FOR YOU
+            </p>
+
+            <h1>Special Letter 💌</h1>
+
+
+        </div>
+
+
+        <!-- AMPLOP -->
+
+        <div class="envelope-area">
+
+            <div class="envelope" id="envelope">
+
+                <div class="envelope-back"></div>
+
+                <div class="letter-paper">
+
+                    <h2>Dear Doyi </h2>
+
+                    <p>
+                        Hei hei siapa nih yang udah kepala dua xixixi.
+                        Selamat ulangtahun yaaaa...
+                        Brarti sudah semakin dewasa ya sekarang, Duh 
+                        aku jadi ga sabar ngeliat kamu umur 25 hehe.
+                    </p>
+
+                    <p>
+                        Ada banyak hal yang ingin
+                        aku sampaikan kepadamu.
+                    </p>
+
+                    <p class="signature">
+                        With love, always ♡
+                    </p>
+
+                </div>
+
+                <div class="envelope-front"></div>
+
+                <div class="envelope-flap"></div>
+
+                <div class="envelope-heart">
+                    ♥
+                </div>
+
+            </div>
+
+
+            <p id="envelopeHint">
+                Ketuk amplop untuk membuka surat ✨
+            </p>
+
+
+            <button id="letterNext"
+                    class="main-button"
+                    onclick="showBirthday()"
+                    disabled>
+
+                Lanjut ke Ucapan 🎂
+
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- ==========================
+         HALAMAN 3: UCAPAN ULANG TAHUN
+    =========================== -->
+
+    <section id="birthdayPage" class="screen">
+
+        <div class="birthday-card">
+
+            <div class="decoration">
+                🎈 🎀 🎈
+            </div>
+
+            <p class="subtitle">
+                TODAY IS YOUR SPECIAL DAY
+            </p>
+
+            <h1>Happy Birthday!</h1>
+
+
+            <div class="birthday-cake">
+                🎂
+            </div>
+
+            <div class="age-box">
+
+                <span>20</span>
+
+                <p>
+                    A new chapter begins
+                </p>
+
+            </div>
+
+
+            <!-- PESAN ULANG TAHUN -->
+
+            <div class="birthday-message">
+
+                <h3>Untuk Orang Favorit aku </h3>
+
+                <p>
+                    Selamat ulang tahun yang ke-20
+                </p>
+
+                <p>
+                    Harapan ku ke kamu untuk ulang tahun mu ini
+                    Semoga keberuntungan selalu menyertai perjalanan hidupmu dan selalu di kelilingi orang yang sayang sama kamu.
+                        
+                    Ingat ya jangan pernah menyerah dalam hal apapun 
+                    Aku percaya kamu akan menjadi orang sukses.
+
+                </p>
+
+                <p>Pliss jaga Kesehatan mu karna itu investasi buat kamu di masa depan, 
+                    aku bener bener pengen kamu hidup lebih lama.
+                </p>
+
+            
+                <p>
+                    Terima kasih sudah menjadi
+                    seseorang yang begitu berarti dan maaf aku tidak pernah bisa jadi pasangan yang baik untukmu.
+                </p>
+
+
+                <h3 class="love-text">
+                    I Still Waiting You
+                </h3>
+
+            </div>
+
+
+        </div>
+
+
+        <!-- TOMBOL NAVIGASI -->
+
+        <div class="navigation">
+
+            <button class="main-button"
+                    onclick="openGallery()">
+
+                Our Memories 📸
+
+            </button>
+
+            <button class="secondary-button"
+                    onclick="openSecret()">
+
+                Secret Message 🔐
+
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- ==========================
+         HALAMAN 4: GALERI FOTO
+    =========================== -->
+
+    <section id="galleryPage" class="screen">
+
+        <div class="section-heading">
+
+            <p class="subtitle">
+                OUR LITTLE MEMORIES
+            </p>
+
+            <h1>Our Memories 📸</h1>
+
+            <p>
+                Aku berharap meski kita tidak bersama sekarang mungkin suatu saat nanti kita bisa terus menciptakan banyak cerita dan kenangan bersama.
+            </p>
+
+        </div>
+
+
+        <!-- DAFTAR FOTO -->
+
+        <div class="gallery">
+
+            <div class="photo-card">
+
+                <img src="images/foto1.jpeg"
+                     alt="Kenangan pertama"
+                     onclick="viewPhoto(this.src)">
+
+                <p>Our First Memory 💗</p>
+
+            </div>
+
+
+            <div class="photo-card">
+
+                <img src="images/foto2.jpeg"
+                     alt="Kenangan kedua"
+                     onclick="viewPhoto(this.src)">
+
+                <p>Beautiful Moments 🌷</p>
+
+            </div>
+
+
+            <div class="photo-card">
+
+                <img src="images/foto3.jpeg"
+                     alt="Kenangan ketiga"
+                     onclick="viewPhoto(this.src)">
+
+                <p>My Favorite Person 🧸</p>
+
+            </div>
+
+
+            <div class="photo-card">
+
+                <img src="images/foto4.jpeg"
+                     alt="Kenangan keempat"
+                     onclick="viewPhoto(this.src)">
+
+                <p>Forever Memories ✨</p>
+
+            </div>
+
+        </div>
+
+
+        <p class="gallery-note">
+            Every picture has a story,
+            and every story has you. 💕
+        </p>
+
+
+        <div class="navigation">
+
+            <button class="main-button"
+                    onclick="openSecret()">
+
+                Buka Pesan Rahasia 🔐
+
+            </button>
+
+            <button class="secondary-button"
+                    onclick="goTo('birthdayPage')">
+
+                Kembali 💗
+
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- ==========================
+         HALAMAN 5: PESAN RAHASIA
+    =========================== -->
+
+    <section id="secretPage" class="screen">
+
+        <div class="secret-card">
+
+            <div class="lock-icon">
+                🔐
+            </div>
+
+            <p class="subtitle">
+                ONLY FOR YOU
+            </p>
+
+            <h1>Secret Message</h1>
+
+            <p class="secret-description">
+                Aku akan bercerita panjang jadi kalo siap untuk baca, masukin aja passwordnya.
+            </p>
+
+
+            <!-- INPUT PASSWORD -->
+
+            <div class="password-area">
+
+                <input
+                    type="password"
+                    id="passwordInput"
+                    placeholder="Masukkan password..."
+                    autocomplete="off"
+                >
+
+                <button class="main-button"
+                        onclick="checkPassword()">
+
+                    Buka Pesan 💌
+
+                </button>
+
+                <p id="passwordError"
+                   class="error-message">
+
+                </p>
+
+            </div>
+
+
+            <!-- PESAN YANG DISEMBUNYIKAN -->
+
+            <div id="secretMessage"
+                 class="secret-message hidden">
+
+
+                <h2>Untuk Doyiku...</h2>
+
+                <p>
+                    Jika kamu berhasil membaca
+                    pesan ini, berarti kamu masih peduli sama aku yaw.
+                </p>
+
+                <p>
+                    Sudah terhitung 7 minggu aku tidak mengetahui kabarmu.
+                    Dan aku yakin kamu lebih baik baik saja tanpa ku.
+                    Bohong rasanya jika aku mengatakan tidak rindu padamu tapi yang sudah terjadi biarlah terjadi. 
+                </p>
+
+                <p>
+                    Dengan segala hal yang sudah kita pernah lalu aku harap hal ini bukan penghambat mu menjadi lebih baik.
+                    Aku selalu ingin melihatmu sukses versimu di masa depan.
+                    Jangan terlalu khawatir dengan apa yang sudah terjadi.
+                    Sekarang fokus saja dulu pada impian dan tujuan mu.
+                    Aku akan mendukung mu dari jauh.
+                </p>
+
+                <P>
+                    Maaf ya untuk segala hal yang  aku lakukan pernah menyakitimu.
+                    Tidak pantas rasanya jika aku ingin meminta kamu kembali dihidupku,
+                    karena rasanya aku hanya labil dan masih kekanak-kanakan pada hubungan itu.
+                </P>
+                
+                <P>
+                    Maaf selama aku tidak merindukan mu dan selalu berimajinasi tentang mu di keseharian ku.
+                    Bahkan sampai sekarang aku masih mengirim pesan text ke nomormu itu,
+                    Meskipun aku tau kamu tidak akan pernah membuka nya.
+                </P>
+
+                <P>Aku sudah berusaha untuk melupakan semua nya dan benci padamu tapi pada akhirnya tetap sulit. 
+                    Meski aku sudah memotong habis rambut ku ini agar  bisa melupakan mu namun upaya itu tidak berpengaruh. 
+                    Aku tidak tau apa yang sudah kamu lakukan pada perasaan ku hingga aku tidak bisa melepaskan mu dari hatiku
+                    sampai aku berpikir mungkin saja kamu menggunakan sihir, sungguh konyol kan?
+                </P>
+
+                <P>Tapi tidak, meski di kepalaku sudah mulai hilang ingatan ku dengan mu hanya kebaikan mu saja yang masih ku ingat 
+                    Aku masih marah padamu karena aku merasa tidak di inginkan oleh mu.
+                    Aku tau aku egois.
+                    Mungkin kamu punya alasan tersendiri yang tidak bisa kamu bagikan padaku dan pada akhirnya aku hanya membebani pikiran mu,
+                    Tapi yasudahlah itu pilihan mu untuk membiarkan ku pergi tanpa menahan ku.
+                </P>
+
+                <P>
+                    Semoga semua hal yang ku dengar tentang mu dari orang asing itu bukan fakta
+                    Sakit rasanya jika ternyata benar kamu melakukan itu padaku.
+                    Awalnya aku percaya pada ucapan orang asing itu karena ia memberikan bukti, namun hatiku lebih memilih lebih percaya padamu.
+                </P>
+
+                <P>
+                    Jika kamu sudah menemukan sosok yang menggantikan ku dihidupmu,
+                    Tolong buang semua kenangan tentang ku ya.
+                    Aku percaya jika kita masih ada harapan bersama pasti Tuhan akan mempertemukan kita kembali.
+                </P>
+            
+
+                <h2>
+                    Sekali lagi Selamat Ulang Tahun,
+                    Kesayangnya aku! 
+                </h2>
+
+                <p class="signature">
+                     ♡
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="navigation">
+
+            <button class="secondary-button"
+                    onclick="goTo('birthdayPage')">
+
+                Kembali ke Ucapan
+
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- ==========================
+         POPUP FOTO
+    =========================== -->
+
+    <div id="photoViewer"
+         class="photo-viewer"
+         onclick="closePhoto()">
+
+        <button class="close-photo"
+                aria-label="Tutup foto">
+
+            ×
+
+        </button>
+
+        <img id="largePhoto"
+             src=""
+             alt="Foto kenangan">
+
+    </div>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <p>
+            Made with 💗 for you
+        </p>
+
+
+    </footer>
+
+
+    <!-- MENGHUBUNGKAN JAVASCRIPT -->
+
+    <script src="script.js"></script>
+
+</body>
+</html>
